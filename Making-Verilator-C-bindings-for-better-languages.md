@@ -39,7 +39,7 @@ double sc_time_stamp() { return 0.0; }
 
 ## Compilation
 
-The verilator command looks something like. Note the inclusion of the verilator library directory. The `--build` option will run the generated makefile for you.
+The verilator command looks something like this. Note the inclusion of the verilator library directory. The `--build` option will run the generated makefile for you.
 ```
 verilator --cc -Wall --trace --build -I"./verilog" \
 		-I/opt/homebrew/Cellar/verilator/5.054/share/verilator/include \
