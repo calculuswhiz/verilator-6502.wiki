@@ -67,4 +67,32 @@ The files you then want to link in the final step are these. At this point, you 
   "../../obj_dir/VALU__ALL.o",
 ```
 
-Then compile your language and link with them and that's it.
+Then compile your language and link with them and that's it. You are now emancipated from C++.
+
+## Odin
+
+For linking to Odin specifically, you link the above in a foreign import section:
+
+```odin
+foreign import MyVALU {
+  "system:c++",
+  "../../obj_dir/verilated_threads.o",
+  "../../obj_dir/verilated.o",
+  "../../obj_dir/verilated_vcd_c.o",
+  "../../obj_dir/VALU.binding.a",
+  "../../obj_dir/VALU__ALL.o",
+}
+```
+
+Use a raw pointer:
+
+```odin
+VALU :: distinct rawptr
+```
+
+Then call as needed:
+```odin
+alu_inst := VALU_create()
+defer VALU_destroy(alu_inst)
+VALU_eval(alu_inst)
+```
