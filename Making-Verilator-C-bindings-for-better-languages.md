@@ -76,9 +76,7 @@ For linking to Odin specifically, you link the above in a foreign import section
 ```odin
 foreign import MyVALU {
   "system:c++",
-  "../../obj_dir/verilated_threads.o",
-  "../../obj_dir/verilated.o",
-  "../../obj_dir/verilated_vcd_c.o",
+  "../../obj_dir/libverilated.a",
   "../../obj_dir/VALU.binding.a",
   "../../obj_dir/VALU__ALL.o",
 }
