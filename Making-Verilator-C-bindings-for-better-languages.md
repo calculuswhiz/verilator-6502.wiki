@@ -78,7 +78,7 @@ foreign import MyVALU {
   "system:c++",
   "../../obj_dir/libverilated.a",
   "../../obj_dir/VALU.binding.a",
-  "../../obj_dir/VALU__ALL.o",
+  "../../obj_dir/VALU__ALL.a",
 }
 ```
 
