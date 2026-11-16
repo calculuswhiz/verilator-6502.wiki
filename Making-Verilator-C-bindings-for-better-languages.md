@@ -60,11 +60,9 @@ ar rcs ./obj_dir/VALU.binding.a ./obj_dir/VALU.binding.o
 The files you then want to link in the final step are these. At this point, you are free to not use a makefile, if your language has a builtin linking mechanism.
 ```
   "system:c++",
-  "../../obj_dir/verilated_threads.o",
-  "../../obj_dir/verilated.o",
-  "../../obj_dir/verilated_vcd_c.o",
+  "../../obj_dir/libverilated.a",
   "../../obj_dir/VALU.binding.a",
-  "../../obj_dir/VALU__ALL.o",
+  "../../obj_dir/VALU__ALL.a",
 ```
 
 Then compile your language and link with them and that's it. You are now emancipated from C++.
